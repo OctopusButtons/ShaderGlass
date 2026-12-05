@@ -132,6 +132,17 @@ with C64 monitor shader applied.
 
 See [Online Manual](https://mausimus.github.io/ShaderGlass/MANUAL.html) for option explanations and Frequently Asked Questions.
 
+#### Framerate issues
+Because ShaderGlass runs simultaneously with a a primarily-focussed game app, the OS may demote ShaderGlass to a lower framerate in the "background" (even though it's effectively in the foreground for the user).  Users with Nvidia GPUs may be able to fix or improve framerate issues by changing the following settings, especially Background Application Max Framerate:
+
+- nvidia app > Graphics > Program Settings > add Shaderglass.exe or click it if it's already in the list.  You can now set settings that differ from the default or global ones:
+  - Make sure the GPU setting matches your intended GPU
+  - Max frame rate: increase if necessary
+  - Power Management Mode: change to Max Performance if necessary
+  - VSync: adjust if necessary.
+  - Show Legacy Settings
+    - Background Application Max Framerate: increase if necessary.
+
 <br/>
 
 ### Code
